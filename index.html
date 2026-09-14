@@ -281,10 +281,12 @@ footer{padding:88px 0 60px}
       </div>
       <p class="meta">IEEE SoutheastCon 2024 · Visible + NIR</p>
       <p class="desc">Identifying the originating camera sensor from a single face image — a provenance question
-        with direct bearing on image forensics and fraud detection. A transfer-learning system over ResNet50,
-        InceptionV3, EfficientNetB0, and VGG16, cross-validated across five benchmark datasets. Building it also
-        taught me a lesson I now apply by default: early accuracy looked suspiciously high until I rebuilt the
-        splits to be subject-disjoint, the same leakage trap that inflates results in fraud data.</p>
+        with direct bearing on image forensics, passport and ID verification, and fraud prevention. A
+        transfer-learning system over ResNet50, InceptionV3, EfficientNetB0, and VGG16, evaluated with 5-fold
+        cross-validation across five benchmark datasets. The care went into the evaluation design: images
+        normalized to grayscale at fixed resolution so the models learned sensor signatures rather than trivial
+        format cues, quality-filtered with three no-reference metrics, and split subject-disjoint so no
+        individual appeared in both training and test data.</p>
       <div class="stats">
         <div class="stat v"><span class="n">~99.8%</span><span class="l">Sensor identification</span></div>
         <div class="stat v"><span class="n">6</span><span class="l">Camera sensors</span></div>
@@ -296,7 +298,7 @@ footer{padding:88px 0 60px}
 
 <section id="applied">
   <div class="wrap">
-    <div class="shead rv"><h2>Applied AI &amp; builds</h2><span class="tag">Independent work · 2024 – present</span></div>
+    <div class="shead rv"><h2>Applied AI</h2><span class="tag">2024 – present</span></div>
     <div class="skills rv">
       <div class="sk">
         <h3>Agentic email system</h3>
@@ -308,14 +310,6 @@ footer{padding:88px 0 60px}
         <h3>Retrieval-augmented pipeline</h3>
         <p>A multi-container RAG system in Haystack and Docker Compose covering the full retrieval lifecycle:
           ingestion, chunking, embedding generation, vector storage, and semantic search.</p>
-      </div>
-      <div class="sk">
-        <h3>Sand Blitz — shipped Android game</h3>
-        <p>An Android game designed, built, and published end to end, live on Google Play. A reminder that
-          finishing and shipping is its own discipline: store requirements, release builds, and the long tail
-          of polish that separates a prototype from a product.
-          <a href="https://play.google.com/store/apps/details?id=com.mycompany.sandblitz"
-             style="color:var(--mwir);text-decoration:none;border-bottom:1px solid var(--mwir)">View on Google Play →</a></p>
       </div>
     </div>
   </div>
